@@ -11,6 +11,8 @@ sourceURL: "https://www.berkshirehathaway.com/news/nov1626.pdf"
 
 [阅读伯克希尔官网英文原文（PDF）](https://www.berkshirehathaway.com/news/nov1626.pdf) · [查看伯克希尔官方公告目录](https://www.berkshirehathaway.com/news/2026news.html)
 
+[延伸阅读：巴菲特 2025 年感恩节致股东信](/buffettletter/2025-thanksgiving/)
+
 ## 伯克希尔·哈撒韦公司新闻公告
 
 **即刻发布 · 2026 年 11 月 16 日**

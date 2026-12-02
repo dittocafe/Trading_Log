@@ -6,4 +6,4 @@ draft: false
 ---
 1957—2025 年巴菲特合伙人信、伯克希尔股东信及 2025 年起 Greg Abel 年度信的中文整理。全部页面保留稳定网址，并标注财年、原作者、中文整理者与官网原文来源。
 
-特别篇：[巴菲特最后一封感恩节致辞（2026 年）](/buffettletter/2026-thanksgiving/)
+特别篇：[巴菲特 2025 年感恩节致股东信](/buffettletter/2025-thanksgiving/) · [巴菲特最后一封感恩节致辞（2026 年）](/buffettletter/2026-thanksgiving/)
